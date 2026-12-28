@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "allcritsounds",
+  "version": "${version}",
+  "name": "All Crit Sounds",
+  "description": "Todos los golpes suenan como críticos (y opcionalmente se ven como críticos). Tecla K para activar/desactivar.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["com.allcrit.AllCritSoundsClient"] },
+  "mixins": ["allcritsounds.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
